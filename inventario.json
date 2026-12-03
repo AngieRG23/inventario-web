@@ -1,5 +1,5 @@
 {
-"actualizado":"03/12/2026 08:29",
+"actualizado":"03/12/2026 08:35",
 "items":[
 {"nombre":"Fusible 3,2 A","numero":"","id":"","cantidad":43,"equipo":"General","closet":"Izquierdo","estante":1,"caja":"Caja azul \"Fusibles\"","observacion":"","foto":"Fusible_3_2_A.jpeg"},
 {"nombre":"Fusibles 5 A","numero":"35-006","id":"","cantidad":32,"equipo":"General","closet":"Izquierdo","estante":1,"caja":"Caja azul \"Fusibles\"","observacion":"","foto":"35-006.jpeg"},
@@ -162,7 +162,7 @@
 {"nombre":".","numero":"","id":"","cantidad":1,"equipo":"","closet":"izquierdo","estante":3,"caja":"caja \"variedad p.a\"","observacion":"","foto":"..png"},
 {"nombre":"LASER DRIVER LLD V2","numero":"9596569001","id":"9267182001","cantidad":1,"equipo":"cobas 8100_InputBuffer\ncobas 8100_Sample Check Module\ncobas p 512\ncobas p 512 LCP1\ncobas p 612\ncobas p 612 LCP1","closet":"izquierdo","estante":3,"caja":"caja \"variedad p.a\"","observacion":"","foto":"9267182001.jpeg"},
 {"nombre":"STEPPING MOTOR L1 ASSY","numero":"12020424001","id":"767-1328","cantidad":1,"equipo":"cobas e 801","closet":"izquierdo","estante":1,"caja":"caja azul \"cajas varias 2\"","observacion":"","foto":"767-1328.png"},
-{"nombre":"STEEL INSERT FOR CENTRIFUGE RACK (5 PCS)","numero":"6782230001","id":"18105100115","cantidad":3,"equipo":"cobas p 312\ncobas p 471\ncobas p 471 LCP1\ncobas p 512\ncobas p 512 LCP1\ncobas p 612\ncobas p 612 LCP1","closet":"izquierdo","estante":3,"caja":"empaque original","observacion":"","foto":"18105100115.png"},
+{"nombre":"STEEL INSERT FOR CENTRIFUGE RACK (5 PCS)","numero":"6782230001","id":"18105100115","cantidad":1,"equipo":"cobas p 312\ncobas p 471\ncobas p 471 LCP1\ncobas p 512\ncobas p 512 LCP1\ncobas p 612\ncobas p 612 LCP1","closet":"izquierdo","estante":3,"caja":"empaque original","observacion":"Quedan 4 unidades","foto":"18105100115.png"},
 {"nombre":"PCB USM MONITOR","numero":"7842295001","id":"727-4102","cantidad":1,"equipo":"cobas c 311\ncobas c 501\ncobas c 502","closet":"Derecho","estante":1,"caja":"Original","observacion":"Usado","foto":"727-4102.png"},
 {"nombre":"PART MOUNTING BRACKET ZS-AXIS","numero":"8115001001","id":"46010712003","cantidad":1,"equipo":"cobas p 312\ncobas p 512\ncobas p 512 LCP1\ncobas p 612\ncobas p 612 LCP1","closet":"izquierdo","estante":3,"caja":"caja \"variedad p.a\"","observacion":"","foto":"46010712003.png"},
 {"nombre":"TUBING, PUN 4X0,75 L=10M","numero":"5521459001","id":"23603","cantidad":1,"equipo":"cobas p 312\ncobas p 471\ncobas p 471 LCP1\ncobas p 512\ncobas p 512 LCP1\ncobas p 612\ncobas p 612 LCP1\ncobas p 671\ncobas p 671 LCP1","closet":"izquierdo","estante":3,"caja":"caja \"variedad p.a\"","observacion":"","foto":"23603.png"},
@@ -306,9 +306,6 @@
 {"nombre":"HEAT CUT FILTER","numero":"04904630001","id":"727-1610","cantidad":1,"equipo":"cobas c 303\ncobas c 311\ncobas c 501\ncobas c 502\ncobas c 503\ncobas c 513\ncobas c 701\ncobas c 702","closet":"izquierdo","estante":1,"caja":"caja azul \"cajas varias 3\"","observacion":"","foto":"727-1610.png"},
 {"nombre":"BARCODE READER XN10","numero":"","id":"","cantidad":1,"equipo":"XN 10","closet":"IZQUIERDO","estante":3,"caja":"CAJA TRANSPARENTE \"VARIEDAD HEMATO\"","observacion":"","foto":""},
 {"nombre":"BELT X1 (CR)","numero":"6342639001","id":"734-3343","cantidad":2,"equipo":"cobas c 502\ncobas c 701 MSB","closet":"izquierdo","estante":4,"caja":"caja azul \"correas\"","observacion":"","foto":"734-3343.jpg"},
-{"nombre":"hola","numero":"","id":"","cantidad":"","equipo":"","closet":"","estante":"","caja":"","observacion":"","foto":""},
-{"nombre":"perro","numero":"","id":"","cantidad":"","equipo":"","closet":"","estante":"","caja":"","observacion":"","foto":""},
-{"nombre":"peero2","numero":"","id":"","cantidad":"","equipo":"","closet":"","estante":"","caja":"","observacion":"","foto":"peero2.jpg"},
 {"nombre":"ibx belt","numero":"8454116001","id":"734-3442","cantidad":1,"equipo":"cobas c 502\ncobas c 701\ncobas c 702\ncobas e 602\ncobas e 801\ncobas e 801 MSB/MSBL\ncobas pro sample buffer unit\ncobas pro SB","closet":"izquierdo","estante":4,"caja":"caja azul \"correas\"","observacion":"","foto":"734-3442.jpg"},
 {"nombre":"MOTOR FOR Z-AXIS, DC 18W, ASSY","numero":"07952376001","id":"63015700000","cantidad":1,"equipo":"cobas p 512 LCP1\ncobas p 612 LCP1","closet":"izquierdo","estante":3,"caja":"caja original","observacion":"","foto":"63015700000.jpg"},
 {"nombre":"KIT TUBE RESERVOIR SP ASSY","numero":"09161830001","id":"798-3922","cantidad":2,"equipo":"cobas e 801","closet":"izquierdo","estante":1,"caja":"caja azul \"herramientas 801\"","observacion":"","foto":"798-3922.png"},
