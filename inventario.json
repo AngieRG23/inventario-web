@@ -1,5 +1,5 @@
 {
-"actualizado":"03/12/2026 08:35",
+"actualizado":"04/12/2026 14:03",
 "items":[
 {"nombre":"Fusible 3,2 A","numero":"","id":"","cantidad":43,"equipo":"General","closet":"Izquierdo","estante":1,"caja":"Caja azul \"Fusibles\"","observacion":"","foto":"Fusible_3_2_A.jpeg"},
 {"nombre":"Fusibles 5 A","numero":"35-006","id":"","cantidad":32,"equipo":"General","closet":"Izquierdo","estante":1,"caja":"Caja azul \"Fusibles\"","observacion":"","foto":"35-006.jpeg"},
@@ -128,7 +128,7 @@
 {"nombre":"ADAPTOR XS (SAMALL2)","numero":"","id":"","cantidad":1,"equipo":"","closet":"IZQUIERDO","estante":2,"caja":"CAJA TRANSPARENTE \"VARIEDAD HEMATO\"","observacion":"","foto":"ADAPTOR_XS__SAMALL2_.png"},
 {"nombre":"PIERCER SET NO.6","numero":"","id":"","cantidad":2,"equipo":"SP10","closet":"IZQUIERDO","estante":2,"caja":"CAJA TRANSPARENTE \"VARIEDAD HEMATO\"","observacion":"","foto":"PIERCER_SET_NO.6.png"},
 {"nombre":"NOZZLE PW DS ASSY","numero":"7835035001","id":"798-9295","cantidad":2,"equipo":"e 801","closet":"Derecho","estante":2,"caja":"caja original","observacion":"usados","foto":"798-9295.png"},
-{"nombre":"SPRING GRP","numero":"7847998001","id":"741-1168","cantidad":1,"equipo":"e 411\n e 601\n e 602\n e 801","closet":"IZQUIERDO","estante":1,"caja":"CAJA AZUL \"EMPAQUES\"","observacion":"","foto":"741-1168.png"},
+{"nombre":"SPRING GRP","numero":"7847998001","id":"741-1168","cantidad":2,"equipo":"e 411\n e 601\n e 602\n e 801","closet":"IZQUIERDO","estante":1,"caja":"CAJA AZUL \"EMPAQUES\"","observacion":"","foto":"741-1168.png"},
 {"nombre":"LVM11 6A3 XS1 A","numero":"","id":"","cantidad":4,"equipo":"","closet":"IZQUIERDO","estante":2,"caja":"CAJA RIMAX","observacion":"USADO","foto":"LVM11_6A3_XS1_A.png"},
 {"nombre":"MASTER VALVE 2MV33 ASSY","numero":"","id":"","cantidad":1,"equipo":"SP10","closet":"IZQUIERDO","estante":2,"caja":"CAJA RIMAX","observacion":"","foto":"MASTER_VALVE_2MV33_ASSY.png"},
 {"nombre":"CAUCHOS NEGROS","numero":"","id":"","cantidad":"","equipo":"","closet":"IZQUIEDO","estante":2,"caja":"CAJA RIMAX","observacion":"VARIOS TAMAÑOS","foto":"CAUCHOS_NEGROS.png"},
@@ -212,7 +212,7 @@
 {"nombre":"PCB DMS 24V / 66W 10TE","numero":"7937717001","id":"16999039868","cantidad":1,"equipo":"cobas p 471\ncobas p 512\ncobas p 612\ncobas p 671","closet":"izquierdo","estante":3,"caja":"caja \"tarjetas 2\"","observacion":"","foto":"16999039868.png"},
 {"nombre":"PCB ASSY U-COM1","numero":"4774850001","id":"614-5016","cantidad":1,"equipo":"","closet":"izquierdo","estante":3,"caja":"bolsa negra \"tarjetas 1\"","observacion":"","foto":""},
 {"nombre":"NBP 1142 501","numero":"","id":"","cantidad":1,"equipo":"CCM?","closet":"IZQUIERDO","estante":3,"caja":"bolsa transparente debajo de bolsa negra \"tarjetas 1\"","observacion":"","foto":"NBP_1142_501.png"},
-{"nombre":"SPRING (SIPPER)","numero":"4547292001","id":"727-1928","cantidad":1,"equipo":"cobas c 311\ncobas c 501","closet":"izquierdo","estante":1,"caja":"caja azul \"variedad\"","observacion":"","foto":"727-1928.png"},
+{"nombre":"SPRING (SIPPER)","numero":"4547292001","id":"727-1928","cantidad":0,"equipo":"cobas c 311\ncobas c 501","closet":"izquierdo","estante":1,"caja":"caja azul \"variedad\"","observacion":"","foto":"727-1928.png"},
 {"nombre":"ISE DEGASSER","numero":"11709747001","id":"714-1700","cantidad":2,"equipo":"cobas 8000 / ISE Module\ncobas c 303\ncobas pro ISE analytical unit","closet":"derecho","estante":3,"caja":"caja original","observacion":"","foto":"714-1700.png"},
 {"nombre":"JIG SIPPER NOZZLE","numero":"07791089001","id":"788-9795","cantidad":2,"equipo":"cobas e 402\ncobas e 801","closet":"izquierdo","estante":3,"caja":"caja opaca \"JIGS\"","observacion":"","foto":"788-9795.png"},
 {"nombre":"CONA TEST TOOL C501 / 502 c701/702","numero":"","id":"","cantidad":1,"equipo":"c 501 c 502 c 701 c702","closet":"izquierdo","estante":4,"caja":"caja original gris","observacion":"","foto":"CONA_TEST_TOOL_C501___502_c701_702.png"},
@@ -266,7 +266,7 @@
 {"nombre":"PROBE S1 ASSY","numero":"07712359001","id":"791-7104","cantidad":3,"equipo":"cobas c 513","closet":"derecho","estante":2,"caja":"original","observacion":"","foto":"791-7104.png"},
 {"nombre":"PROBE R ASSY","numero":"07712367001","id":"791-7107","cantidad":3,"equipo":"cobas c 513","closet":"derecho","estante":2,"caja":"original","observacion":"","foto":"791-7107.png"},
 {"nombre":"ASP ASSY NO. 8","numero":"","id":"","cantidad":1,"equipo":"XN 10","closet":"IZQUIERDO","estante":2,"caja":"CAJA ORIGINAL","observacion":"NUEVO","foto":""},
-{"nombre":"LIGHT BARRIER DET-C4 PI ASSY","numero":"03735940001","id":"727-5034","cantidad":"Varios","equipo":"cobas 6000 core unit\ncobas 8000 / ISE Module\ncobas 8000 core unit\ncobas c 311\ncobas c 501\ncobas c 502\ncobas c 503 drive line\ncobas c 503 transportation line\ncobas c 513\ncobas c 701\ncobas c 702\ncobas c 703\ncobas e 402\ncobas e 602\ncobas e 801\ncobas e 801 drive line\ncobas e 801 MSB/MSBL\ncobas ISE neo 1800\ncobas ISE neo 900\ncobas pro ISE analytical unit\ncobas pro sample buffer unit\ncobas pro sample supply unit\ncobas pro SB\ncobas pro SBL c 503\ncobas pro SBL e 801\ncobas pro SSU","closet":"izquierdo","estante":4,"caja":"caja azul \"sensores\"","observacion":"usados","foto":"727-5034.png"},
+{"nombre":"LIGHT BARRIER DET-C4 PI ASSY","numero":"03735940001","id":"727-5034","cantidad":"Varios","equipo":"cobas 6000 core unit\ncobas 8000 / ISE Module\ncobas 8000 core unit\ncobas c 311\ncobas c 501\ncobas c 502\ncobas c 503 drive line\ncobas c 503 transportation line\ncobas c 513\ncobas c 701\ncobas c 702\ncobas c 703\ncobas e 402\ncobas e 602\ncobas e 801\ncobas e 801 drive line\ncobas e 801 MSB/MSBL\ncobas ISE neo 1800\ncobas ISE neo 900\ncobas pro ISE analytical unit\ncobas pro sample buffer unit\ncobas pro sample supply unit\ncobas pro SB\ncobas pro SBL c 503\ncobas pro SBL e 801\ncobas pro SSU","closet":"izquierdo","estante":4,"caja":"caja azul \"sensores\"","observacion":"usados. 4 nuevos","foto":"727-5034.png"},
 {"nombre":"REFLECTIVE SENSOR PSR 50 LA","numero":"11905422001","id":"16031304001","cantidad":0,"equipo":"cobas p 312\ncobas p 471\ncobas p 471 LCP1\ncobas p 512\ncobas p 512 LCP1\ncobas p 612\ncobas p 612 LCP1\ncobas p 671\ncobas p 671 LCP1","closet":"izquierdo","estante":3,"caja":"\"variedad p.a\"","observacion":"nuevo","foto":"16031304001.png"},
 {"nombre":"TOOL GRIPPER ADJUSTMENT","numero":"11802941001","id":"741-1471","cantidad":1,"equipo":"cobas e 402\ncobas e 602\ncobas e 801\ncobas i 601","closet":"izquierdo","estante":3,"caja":"caja \"magazine jig\"","observacion":"","foto":"741-1471.png"},
 {"nombre":"TOOL R CELL ADJUSTING","numero":"07735898001","id":"791-1831","cantidad":2,"equipo":"cobas c 503\ncobas c 513\ncobas c 703","closet":"izquierdo","estante":3,"caja":"caja opaca \"jigs\"","observacion":"","foto":"791-1831.png"},
@@ -320,6 +320,7 @@
 {"nombre":"PCB ASSY FFC2","numero":"07846550001","id":"734-5029","cantidad":6,"equipo":"cobas c 502\ncobas c 701\ncobas c 702\ncobas e 602\ncobas e 801\ncobas e 801 MSB/MSBL\ncobas pro sample buffer unit\ncobas pro SB","closet":"izquierdo","estante":1,"caja":"caja azul \"variedad\"","observacion":"","foto":"734-5029.jpg"},
 {"nombre":"TUBE RS GUIDE R","numero":"09829105001","id":"798-7474","cantidad":2,"equipo":"cobas e 801","closet":"izquierdo","estante":1,"caja":"caja azul \"herramientas 801\"","observacion":"","foto":"798-7474.jpg"},
 {"nombre":"TUBE RS GUIDE L","numero":"09829091001","id":"798-7475","cantidad":2,"equipo":"e 801","closet":"izquierdo","estante":1,"caja":"caja azul \"herramientas 801\"","observacion":"","foto":"798-7475.jpg"},
-{"nombre":"TUBE WASTE SWS ISE (MOD)","numero":"10385600001","id":"792-6748-MOD","cantidad":2,"equipo":"cobas pro ISE analytical unit","closet":"izquierdo","estante":1,"caja":"caja azul \"variedad\"","observacion":"","foto":"792-6748-MOD.jpg"}
+{"nombre":"TUBE WASTE SWS ISE (MOD)","numero":"10385600001","id":"792-6748-MOD","cantidad":2,"equipo":"cobas pro ISE analytical unit","closet":"izquierdo","estante":1,"caja":"caja azul \"variedad\"","observacion":"","foto":"792-6748-MOD.jpg"},
+{"nombre":"motor KH42JM2R030","numero":"","id":"","cantidad":1,"equipo":"XN 10","closet":"izquierdo","estante":3,"caja":"caja \"motores\"","observacion":"","foto":""}
 ]
 }
