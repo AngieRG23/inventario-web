@@ -1,5 +1,5 @@
 {
-"actualizado":"04/12/2026 14:03",
+"actualizado":"05/12/2026 11:45",
 "items":[
 {"nombre":"Fusible 3,2 A","numero":"","id":"","cantidad":43,"equipo":"General","closet":"Izquierdo","estante":1,"caja":"Caja azul \"Fusibles\"","observacion":"","foto":"Fusible_3_2_A.jpeg"},
 {"nombre":"Fusibles 5 A","numero":"35-006","id":"","cantidad":32,"equipo":"General","closet":"Izquierdo","estante":1,"caja":"Caja azul \"Fusibles\"","observacion":"","foto":"35-006.jpeg"},
@@ -321,6 +321,21 @@
 {"nombre":"TUBE RS GUIDE R","numero":"09829105001","id":"798-7474","cantidad":2,"equipo":"cobas e 801","closet":"izquierdo","estante":1,"caja":"caja azul \"herramientas 801\"","observacion":"","foto":"798-7474.jpg"},
 {"nombre":"TUBE RS GUIDE L","numero":"09829091001","id":"798-7475","cantidad":2,"equipo":"e 801","closet":"izquierdo","estante":1,"caja":"caja azul \"herramientas 801\"","observacion":"","foto":"798-7475.jpg"},
 {"nombre":"TUBE WASTE SWS ISE (MOD)","numero":"10385600001","id":"792-6748-MOD","cantidad":2,"equipo":"cobas pro ISE analytical unit","closet":"izquierdo","estante":1,"caja":"caja azul \"variedad\"","observacion":"","foto":"792-6748-MOD.jpg"},
-{"nombre":"motor KH42JM2R030","numero":"","id":"","cantidad":1,"equipo":"XN 10","closet":"izquierdo","estante":3,"caja":"caja \"motores\"","observacion":"","foto":""}
+{"nombre":"motor KH42JM2R030","numero":"","id":"","cantidad":1,"equipo":"XN 10","closet":"izquierdo","estante":3,"caja":"caja \"motores\"","observacion":"","foto":""},
+{"nombre":"WINDOW OUT","numero":"05206332001","id":"731-1841","cantidad":1,"equipo":"cobas c 701\ncobas c 702","closet":"izquierdo","estante":1,"caja":"caja azul \"herramientas 701\"","observacion":"","foto":"731-1841.jpg"},
+{"nombre":"TUBE SR 8X12","numero":"05548683001","id":"987-7064","cantidad":1,"equipo":"cobas 8000 / ISE Module\ncobas c 303\ncobas c 311\ncobas c 501\ncobas c 502\ncobas c 503\ncobas c 513\ncobas c 701\ncobas c 702\ncobas e 402\ncobas e 411\ncobas e 601\ncobas e 602\ncobas e 801 MSB/MSBL\ncobas pro SB\ncobas pro SSU","closet":"derecho","estante":4,"caja":"caja roja","observacion":"","foto":"987-7064.jpg"},
+{"nombre":"RINSE TUBE ASSY","numero":"05357195001","id":"727-0631","cantidad":1,"equipo":"cobas c 501\ncobas c 502","closet":"derecho","estante":4,"caja":"caja roja","observacion":"","foto":"727-0631.jpg"},
+{"nombre":"TUBE (1) RINSE ASSY","numero":"06463096001","id":"731-0622","cantidad":1,"equipo":"cobas c 701\ncobas c 702","closet":"derecho","estante":4,"caja":"caja roja","observacion":"","foto":"731-0622.jpg"},
+{"nombre":"TUBE TYGON 3.17IDX6.35OD","numero":"05548624001","id":"737-0641","cantidad":2,"equipo":"cobas 8000 / ISE Module\ncobas 8100_AddOnBuffer\ncobas c 303\ncobas c 311\ncobas c 501\ncobas c 502\ncobas c 503\ncobas c 513\ncobas c 701\ncobas c 702\ncobas e 411\ncobas e 601\ncobas e 602\ncobas e 801","closet":"derecho","estante":4,"caja":"caja roja","observacion":"","foto":"737-0641.jpg"},
+{"nombre":"TUBING 77S","numero":"09044035001","id":"798-3077","cantidad":1,"equipo":"cobas e 801","closet":"derecho","estante":4,"caja":"caja roja","observacion":"","foto":"798-3077.jpg"},
+{"nombre":"cobas 8000 Transport Belt 4 (w/o ISE)","numero":"05990025001","id":"734-0488","cantidad":2,"equipo":"cobas 8000 core unit\ncobas c 503","closet":"derecho","estante":4,"caja":"caja roja","observacion":"","foto":""},
+{"nombre":"cobas 8000 cobas Transport Belt 4","numero":"05642116001","id":"734-0484","cantidad":1,"equipo":"Cobas 8000 core unit\ncobas c 503","closet":"DERECHO","estante":4,"caja":"CAJA ROJA","observacion":"","foto":""},
+{"nombre":"TUBE 510","numero":"07848323001","id":"741-1778","cantidad":3,"equipo":"cobas e 411","closet":"DERECHO","estante":4,"caja":"CAJA ROJA","observacion":"","foto":"741-1778.jpg"},
+{"nombre":"PIPING (11) A","numero":"08183422001","id":"734-2716","cantidad":1,"equipo":"cobas 8000 / ISE Module","closet":"DERECHO","estante":4,"caja":"CAJA ROJA","observacion":"","foto":"734-2716.png"},
+{"nombre":"TUBING 58","numero":"08009058001","id":"788-0758","cantidad":1,"equipo":"cobas e 801","closet":"DERECHO","estante":4,"caja":"CAJA ROJA","observacion":"","foto":"788-0758.jpg"},
+{"nombre":"TUBING 59","numero":"08009066001","id":"788-0759","cantidad":1,"equipo":"cobas e 801","closet":"DERECHO","estante":4,"caja":"CAJA ROJA","observacion":"","foto":"788-0759.jpg"},
+{"nombre":"SILICONE TUBE 0,8","numero":"07839189001","id":"717-2098","cantidad":1,"equipo":"cobas 8000 / ISE Module\ncobas c 311\ncobas c 501\ncobas c 502","closet":"DERECHO","estante":4,"caja":"CAJA ROJA","observacion":"","foto":""},
+{"nombre":"TUBE PV (2PCS/180MM SET)","numero":"03731596001","id":"741-0941","cantidad":1,"equipo":"cobas e 411","closet":"DERECHO","estante":4,"caja":"CAJA ROJA","observacion":"","foto":""},
+{"nombre":"TUBING 58 A","numero":"10364262001","id":"798-0958","cantidad":1,"equipo":"cobas e 801","closet":"derecho","estante":4,"caja":"caja roja","observacion":"","foto":"798-0958.png"}
 ]
 }
