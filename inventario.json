@@ -1,5 +1,5 @@
 {
-"actualizado":"05/12/2026 11:47",
+"actualizado":"07/12/2026 15:03",
 "items":[
 {"nombre":"Fusible 3,2 A","numero":"","id":"","cantidad":43,"equipo":"General","closet":"Izquierdo","estante":1,"caja":"Caja azul \"Fusibles\"","observacion":"","foto":"Fusible_3_2_A.jpeg"},
 {"nombre":"Fusibles 5 A","numero":"35-006","id":"","cantidad":32,"equipo":"General","closet":"Izquierdo","estante":1,"caja":"Caja azul \"Fusibles\"","observacion":"","foto":"35-006.jpeg"},
@@ -255,13 +255,13 @@
 {"nombre":"Z / S-FPC ASSY","numero":"05330424001","id":"734-1204","cantidad":2,"equipo":"cobas c 502\ncobas c 701\ncobas c 702\ncobas e 602\ncobas e 801 MSB/MSBL\ncobas pro sample buffer unit\ncobas pro SB","closet":"izquierdo","estante":1,"caja":"caja azul \"variedad\"","observacion":"","foto":"734-1204.png"},
 {"nombre":"RFID-R3 SP ASSY","numero":"09899570001","id":"837-4231","cantidad":2,"equipo":"cobas c 303\ncobas c 503\ncobas e 402\ncobas e 801\ncobas pro ISE analytical unit","closet":"izquierdo","estante":1,"caja":"caja azul \"herramientas e801\"","observacion":"","foto":"837-4231.png"},
 {"nombre":"TUBE RS GUIDE L","numero":"09829091001","id":"798-7475","cantidad":1,"equipo":"cobas e 801","closet":"izquierdo","estante":1,"caja":"caja azul \"herramientas e801\"","observacion":"","foto":"798-7475.jpg"},
-{"nombre":"PROBE CTS ASSY","numero":"07855257001","id":"791-7190","cantidad":10,"equipo":"cobas c 513","closet":"derecho","estante":2,"caja":"original","observacion":"","foto":"791-7190.png"},
+{"nombre":"PROBE CTS ASSY","numero":"07855257001","id":"791-7190","cantidad":3,"equipo":"cobas c 513","closet":"derecho","estante":2,"caja":"original","observacion":"usadas","foto":"791-7190.png"},
 {"nombre":"NOZZLE REAGENT","numero":"04804376001","id":"727-0900","cantidad":2,"equipo":"cobas c 501\ncobas c 502","closet":"derecho","estante":2,"caja":"caja original","observacion":"","foto":"727-0900.png"},
 {"nombre":"NOZZLE R (MAIN UNIT) S 2 ASSY","numero":"09717676001","id":"798-9165","cantidad":1,"equipo":"cobas e 801\ncobas i 601","closet":"derecho","estante":2,"caja":"caja orriginal","observacion":"gris, usada","foto":"798-9165.png"},
 {"nombre":"PROBE SAMPLE","numero":"08245401001","id":"727-0595","cantidad":1,"equipo":"cobas c 501\ncobas c 502","closet":"derecho","estante":2,"caja":"original","observacion":"","foto":"727-0595.png"},
 {"nombre":"NOZZLE S (MAIN UNIT) SP A ASSY","numero":"09394583001","id":"798-9151","cantidad":3,"equipo":"cobas e 402\ncobas e 801","closet":"derecho","estante":2,"caja":"original","observacion":"Una nueva, dos usadas sin empaque","foto":"798-9151.png"},
 {"nombre":"NOZZLE SIP (MAIN UNIT) S ASSY","numero":"07834985001","id":"798-9236","cantidad":4,"equipo":"cobas e 801","closet":"derecho","estante":2,"caja":"","observacion":"Dos usados, dos nuevos","foto":"798-9236.png"},
-{"nombre":"NOZZLE(A) S ASSY","numero":"09812024001","id":"731-0329","cantidad":5,"equipo":"cobas 8000 / ISE Module\ncobas c 701\ncobas c 702","closet":"derecho","estante":2,"caja":"original","observacion":"","foto":"731-0329.png"},
+{"nombre":"NOZZLE(A) S ASSY","numero":"09812024001","id":"731-0329","cantidad":2,"equipo":"cobas 8000 / ISE Module\ncobas c 701\ncobas c 702","closet":"derecho","estante":2,"caja":"original","observacion":"","foto":"731-0329.png"},
 {"nombre":"NOZZLE R N ASSY","numero":"05778964001","id":"731-0328","cantidad":2,"equipo":"cobas c 701\ncobas c 702","closet":"derecho","estante":2,"caja":"original","observacion":"versión anterior","foto":"731-0328.png"},
 {"nombre":"PROBE S1 ASSY","numero":"07712359001","id":"791-7104","cantidad":3,"equipo":"cobas c 513","closet":"derecho","estante":2,"caja":"original","observacion":"","foto":"791-7104.png"},
 {"nombre":"PROBE R ASSY","numero":"07712367001","id":"791-7107","cantidad":3,"equipo":"cobas c 513","closet":"derecho","estante":2,"caja":"original","observacion":"","foto":"791-7107.png"},
