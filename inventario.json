@@ -1,5 +1,5 @@
 {
-"actualizado":"07/12/2026 15:04",
+"actualizado":"10/12/2026 10:47",
 "items":[
 {"nombre":"Fusible 3,2 A","numero":"","id":"","cantidad":43,"equipo":"General","closet":"Izquierdo","estante":1,"caja":"Caja azul \"Fusibles\"","observacion":"","foto":"Fusible_3_2_A.jpeg"},
 {"nombre":"Fusibles 5 A","numero":"35-006","id":"","cantidad":32,"equipo":"General","closet":"Izquierdo","estante":1,"caja":"Caja azul \"Fusibles\"","observacion":"","foto":"35-006.jpeg"},
@@ -336,6 +336,7 @@
 {"nombre":"TUBING 59","numero":"08009066001","id":"788-0759","cantidad":1,"equipo":"cobas e 801","closet":"DERECHO","estante":4,"caja":"CAJA ROJA","observacion":"","foto":"788-0759.jpg"},
 {"nombre":"SILICONE TUBE 0,8","numero":"07839189001","id":"717-2098","cantidad":1,"equipo":"cobas 8000 / ISE Module\ncobas c 311\ncobas c 501\ncobas c 502","closet":"DERECHO","estante":4,"caja":"CAJA ROJA","observacion":"","foto":""},
 {"nombre":"TUBE PV (2PCS/180MM SET)","numero":"03731596001","id":"741-0941","cantidad":1,"equipo":"cobas e 411","closet":"DERECHO","estante":4,"caja":"CAJA ROJA","observacion":"","foto":""},
-{"nombre":"TUBING 58 A","numero":"10364262001","id":"798-0958","cantidad":1,"equipo":"cobas e 801","closet":"derecho","estante":4,"caja":"caja roja","observacion":"","foto":"798-0958.png"}
+{"nombre":"TUBING 58 A","numero":"10364262001","id":"798-0958","cantidad":1,"equipo":"cobas e 801","closet":"derecho","estante":4,"caja":"caja roja","observacion":"","foto":"798-0958.png"},
+{"nombre":"TUBING RINSE 2 ASSY","numero":"08963096001","id":"791-0656","cantidad":1,"equipo":"cobas c 503\ncobas c 513","closet":"derecho","estante":4,"caja":"caja roja","observacion":"","foto":"791-0656.jpg"}
 ]
 }
